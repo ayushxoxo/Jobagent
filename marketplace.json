@@ -1,0 +1,7 @@
+{
+  "name": "local-job-agent",
+  "owner": {"name": "Ayush Sharma"},
+  "plugins": [
+    {"name": "job-agent", "source": "./job-agent", "description": "Job application agent"}
+  ]
+}
