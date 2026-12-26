@@ -1,0 +1,642 @@
+{
+  "_note": "Answer bank. Entries are tried top to bottom; the first pattern that matches the question wins. status 'ask' means the agent must stop and ask you. Change a value with: ja.py answers set <key> \"<value>\"",
+  "generated_patterns": [
+    "cover letter",
+    "why (do you want|are you interested|this (role|company|position|job))",
+    "why .*(join|work (at|for|with)) ",
+    "what (interests|excites|attracts) you",
+    "about yourself",
+    "describe your (relevant )?experience",
+    "summary of your experience",
+    "why should we hire",
+    "motivat",
+    "what makes you",
+    "additional information",
+    "anything else"
+  ],
+  "answers": [
+    {
+      "key": "resume",
+      "patterns": [
+        "resume",
+        "\\bcv\\b",
+        "curriculum vitae"
+      ],
+      "value": "UPLOAD_CV_FILE",
+      "status": "set",
+      "note": "Upload the fact-checked PDF returned by apply begin."
+    },
+    {
+      "key": "legal_declarations",
+      "patterns": [
+        "criminal",
+        "convict",
+        "background (check|verification)",
+        "non-?compete",
+        "\\bbond\\b",
+        "service agreement",
+        "restrictive covenant",
+        "drug test"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "talent_pool",
+      "patterns": [
+        "talent (pool|community)",
+        "future (openings|opportunities|roles)",
+        "marketing",
+        "newsletter",
+        "sms",
+        "text message"
+      ],
+      "value": "No",
+      "status": "set"
+    },
+    {
+      "key": "privacy_consent",
+      "patterns": [
+        "privacy",
+        "consent",
+        "data protection",
+        "gdpr",
+        "terms (and|&) conditions",
+        "i (agree|acknowledge|certify|confirm)",
+        "candidate (notice|policy)"
+      ],
+      "value": "Yes",
+      "status": "set",
+      "note": "Covers consent to process this application only. For marketing or talent-pool opt-ins, answer No."
+    },
+    {
+      "key": "ctc_both",
+      "patterns": [
+        "current.*expected",
+        "expected.*current"
+      ],
+      "value": "Current: 9 LPA. Expected: 12 to 15 LPA.",
+      "status": "set"
+    },
+    {
+      "key": "current_ctc",
+      "patterns": [
+        "current (annual )?(ctc|salary|compensation|pay|package)",
+        "present (ctc|salary)",
+        "(ctc|salary).*(current|present)",
+        "last drawn"
+      ],
+      "value": "9 LPA",
+      "alt": {
+        "lakhs": "9",
+        "inr_per_year": "900000"
+      },
+      "status": "set"
+    },
+    {
+      "key": "expected_ctc",
+      "patterns": [
+        "expect.*(ctc|salary|compensation|pay|package)",
+        "(ctc|salary|compensation|pay|package).*expect",
+        "desired (salary|compensation|pay)",
+        "salary requirement",
+        "compensation requirement"
+      ],
+      "value": "12 LPA",
+      "alt": {
+        "lakhs": "12",
+        "inr_per_year": "1200000",
+        "range": "12 to 15 LPA"
+      },
+      "status": "set",
+      "note": "Use the range when the field is free text. Use the single figure when one number is required."
+    },
+    {
+      "key": "serving_notice",
+      "patterns": [
+        "serving (your |the )?notice",
+        "currently serving",
+        "have you resigned",
+        "last working da"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "notice_period",
+      "patterns": [
+        "notice period",
+        "notice time",
+        "how soon",
+        "when can you (start|join)",
+        "earliest .*(start|join)",
+        "availab.* to (start|join)",
+        "joining (time|date)",
+        "start date"
+      ],
+      "value": "3 months",
+      "alt": {
+        "days": "90",
+        "weeks": "13",
+        "months": "3"
+      },
+      "status": "set"
+    },
+    {
+      "key": "fulltime_experience",
+      "patterns": [
+        "full[- ]time .*experience",
+        "exclud.* internship",
+        "post[- ]qualification",
+        "after graduation"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "employment_type",
+      "patterns": [
+        "employment type",
+        "type of employment",
+        "nature of employment",
+        "are you (a )?(permanent|full[- ]time)"
+      ],
+      "value": "Graduate Engineer Trainee (one-year trainee role, to Jun 2027)",
+      "status": "set"
+    },
+    {
+      "key": "citizenship",
+      "patterns": [
+        "citizen",
+        "nationality"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "pentest_experience",
+      "patterns": [
+        "experience (with|in|using|of) (burp|penetration|pen ?test|vapt|web application (security|penetration)|nmap|nessus|metasploit|owasp|vulnerability assessment)",
+        "years of experience.* (in|with) (penetration|pen ?test|vapt|web application security|security testing|offensive security|cyber ?security|information security)"
+      ],
+      "value": "1 year",
+      "alt": {
+        "years": "1",
+        "months": "12"
+      },
+      "status": "set",
+      "note": "Johnson Controls from Jan 2026, as intern then Graduate Engineer Trainee."
+    },
+    {
+      "key": "total_experience",
+      "patterns": [
+        "(total|overall) .*experience",
+        "years of (professional |work |relevant |total )?experience( do you have)?\\??$",
+        "experience in (cyber ?security|information security|security)\\??$",
+        "work experience \\(?(in )?years"
+      ],
+      "value": "1 year",
+      "alt": {
+        "years": "1",
+        "months": "12"
+      },
+      "status": "set",
+      "note": "Counts Johnson Controls from Jan 2026: about 6 months as an intern, then Graduate Engineer Trainee from Jun 2026. If the form asks for full-time experience or says to exclude internships, treat it as unknown."
+    },
+    {
+      "key": "current_company",
+      "patterns": [
+        "current (company|employer|organi[sz]ation)",
+        "present (company|employer)",
+        "most recent (company|employer)",
+        "company name",
+        "employer name"
+      ],
+      "value": "Johnson Controls India",
+      "status": "set"
+    },
+    {
+      "key": "current_title",
+      "patterns": [
+        "current (job )?(title|role|designation|position)",
+        "job title",
+        "designation",
+        "most recent (title|role)"
+      ],
+      "value": "Graduate Engineer Trainee",
+      "status": "set",
+      "alt": {
+        "long": "Graduate Engineer Trainee, Penetration Testing"
+      }
+    },
+    {
+      "key": "highest_education",
+      "patterns": [
+        "highest .*(education|qualification|degree)",
+        "level of education"
+      ],
+      "value": "B.Tech (Bachelor of Technology), Computer Science",
+      "alt": {
+        "level": "Bachelor's degree"
+      },
+      "status": "set"
+    },
+    {
+      "key": "university",
+      "patterns": [
+        "university",
+        "college",
+        "institut",
+        "school name",
+        "^school"
+      ],
+      "value": "Shri Balwant Institute of Technology (SBIT), GGSIPU",
+      "status": "set"
+    },
+    {
+      "key": "graduation_year",
+      "patterns": [
+        "graduat",
+        "year of passing",
+        "passing year",
+        "passed out",
+        "completion (year|date)"
+      ],
+      "value": "2026",
+      "alt": {
+        "month_year": "Nov 2026",
+        "completed": "Yes"
+      },
+      "status": "set"
+    },
+    {
+      "key": "cgpa",
+      "patterns": [
+        "cgpa",
+        "\\bgpa\\b",
+        "percentage",
+        "grade",
+        "marks"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "field_of_study",
+      "patterns": [
+        "field of study",
+        "major",
+        "discipline",
+        "speciali[sz]ation",
+        "stream"
+      ],
+      "value": "Computer Science",
+      "status": "set"
+    },
+    {
+      "key": "degree",
+      "patterns": [
+        "degree"
+      ],
+      "value": "B.Tech",
+      "alt": {
+        "long": "Bachelor of Technology"
+      },
+      "status": "set"
+    },
+    {
+      "key": "certs_not_held",
+      "patterns": [
+        "oscp",
+        "osep",
+        "oswe",
+        "\\bceh\\b",
+        "crtp",
+        "crto",
+        "ejpt",
+        "cissp",
+        "gpen"
+      ],
+      "value": "No",
+      "status": "set"
+    },
+    {
+      "key": "certifications",
+      "patterns": [
+        "certification"
+      ],
+      "value": "Google Cybersecurity Professional Certificate (Google / Coursera, Sep 2024)",
+      "status": "set"
+    },
+    {
+      "key": "work_authorisation",
+      "patterns": [
+        "authori[sz]ed to work",
+        "legally (authori|eligible|allowed|permitted)",
+        "right to work",
+        "work (permit|authori[sz]ation)",
+        "eligible to work"
+      ],
+      "value": "Yes",
+      "status": "set",
+      "note": "Applies to India. For any other country, treat as unknown."
+    },
+    {
+      "key": "sponsorship",
+      "patterns": [
+        "sponsor",
+        "visa"
+      ],
+      "value": "No",
+      "status": "set",
+      "note": "Applies to jobs in India only. For any other country, treat as unknown."
+    },
+    {
+      "key": "relocation",
+      "patterns": [
+        "relocat"
+      ],
+      "value": "Yes",
+      "status": "set"
+    },
+    {
+      "key": "preferred_location",
+      "patterns": [
+        "prefer.* location",
+        "location prefer",
+        "which location"
+      ],
+      "value": "Open to any location",
+      "status": "set"
+    },
+    {
+      "key": "work_mode",
+      "patterns": [
+        "remote",
+        "hybrid",
+        "on-?site",
+        "work from (office|home)",
+        "\\bwfo\\b",
+        "work mode",
+        "days (in|a week in) (the )?office"
+      ],
+      "value": "Yes",
+      "alt": {
+        "text": "Open to on-site, hybrid or remote"
+      },
+      "status": "set"
+    },
+    {
+      "key": "shift_travel",
+      "patterns": [
+        "shift",
+        "night",
+        "rotational",
+        "24x7",
+        "24/7",
+        "travel",
+        "weekend"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "linkedin",
+      "patterns": [
+        "linkedin"
+      ],
+      "value": "https://www.linkedin.com/in/ayush-sharma-11250a291",
+      "status": "set"
+    },
+    {
+      "key": "github",
+      "patterns": [
+        "github",
+        "gitlab"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "practice_profile",
+      "patterns": [
+        "hack ?the ?box",
+        "tryhackme",
+        "\\bhtb\\b",
+        "bug bounty",
+        "hackerone",
+        "bugcrowd"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "portfolio",
+      "patterns": [
+        "portfolio",
+        "website",
+        "personal site",
+        "blog",
+        "other (link|url)",
+        "twitter",
+        "\\bx\\.com"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "email",
+      "patterns": [
+        "^(your |personal |primary |contact |candidate )?e-?mail( address| id)?\\b"
+      ],
+      "value": "ayushcybertech@gmail.com",
+      "status": "set"
+    },
+    {
+      "key": "phone",
+      "patterns": [
+        "^(your |primary |contact )?(phone|mobile|telephone|cell)",
+        "contact number",
+        "whatsapp number",
+        "phone number",
+        "mobile number"
+      ],
+      "value": "+91 8287070188",
+      "alt": {
+        "national": "8287070188",
+        "country_code": "+91"
+      },
+      "status": "set"
+    },
+    {
+      "key": "first_name",
+      "patterns": [
+        "first name",
+        "given name",
+        "preferred name"
+      ],
+      "value": "Ayush",
+      "status": "set"
+    },
+    {
+      "key": "last_name",
+      "patterns": [
+        "last name",
+        "surname",
+        "family name"
+      ],
+      "value": "Sharma",
+      "status": "set"
+    },
+    {
+      "key": "full_name",
+      "patterns": [
+        "^(full |legal |your |candidate |applicant )?name\\b",
+        "full name",
+        "legal name"
+      ],
+      "value": "Ayush Sharma",
+      "status": "set"
+    },
+    {
+      "key": "country",
+      "patterns": [
+        "^country",
+        "country of residence",
+        "which country"
+      ],
+      "value": "India",
+      "alt": {
+        "dial_code": "+91"
+      },
+      "status": "set"
+    },
+    {
+      "key": "current_location",
+      "patterns": [
+        "current (location|city)",
+        "where are you (currently )?(based|located)",
+        "^(city|location|town)\\b",
+        "city of residence",
+        "which city",
+        "^(current |home |street |postal )?address"
+      ],
+      "value": "Pune, Maharashtra, India",
+      "alt": {
+        "city": "Pune",
+        "state": "Maharashtra"
+      },
+      "status": "set",
+      "note": "Taken from the current job location. A full street address or PIN code is not on file: treat that as unknown."
+    },
+    {
+      "key": "date_of_birth",
+      "patterns": [
+        "date of birth",
+        "\\bdob\\b",
+        "birth",
+        "\\bage\\b",
+        "18 years"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "gender",
+      "patterns": [
+        "gender",
+        "\\bsex\\b",
+        "pronoun"
+      ],
+      "value": "Prefer not to say",
+      "status": "set",
+      "note": "If that option is missing and the field is optional, leave it blank. If it is required, treat as unknown."
+    },
+    {
+      "key": "diversity",
+      "patterns": [
+        "disabilit",
+        "veteran",
+        "\\brace\\b",
+        "ethnic",
+        "hispanic",
+        "caste",
+        "religion",
+        "marital",
+        "sexual orientation"
+      ],
+      "value": "Prefer not to say",
+      "status": "set",
+      "note": "Pick the decline option. If there is none and the field is required, treat as unknown."
+    },
+    {
+      "key": "reason_for_leaving",
+      "patterns": [
+        "why .*(leav|looking|chang)",
+        "reason for (leaving|change|job change|looking)"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "referral",
+      "patterns": [
+        "referred by",
+        "employee referral",
+        "\\breferr"
+      ],
+      "value": "No",
+      "status": "set"
+    },
+    {
+      "key": "source",
+      "patterns": [
+        "how did you (hear|find|learn)",
+        "where did you (hear|find|see)",
+        "source of (application|this job)"
+      ],
+      "value": "Company careers page",
+      "status": "set"
+    },
+    {
+      "key": "applied_before",
+      "patterns": [
+        "applied .*before",
+        "previously applied",
+        "have you (ever )?applied"
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "worked_here_before",
+      "patterns": [
+        "previously (worked|employed|been employed)",
+        "worked (for|at|with) .*(before|previously|in the past)",
+        "former employee",
+        "have you (ever )?(worked|been employed)"
+      ],
+      "value": "No",
+      "status": "set"
+    },
+    {
+      "key": "relatives",
+      "patterns": [
+        "relative",
+        "family member",
+        "conflict of interest",
+        "related to (any|an) "
+      ],
+      "value": "",
+      "status": "ask"
+    },
+    {
+      "key": "languages",
+      "patterns": [
+        "language"
+      ],
+      "value": "",
+      "status": "ask"
+    }
+  ]
+}

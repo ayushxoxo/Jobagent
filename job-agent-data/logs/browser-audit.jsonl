@@ -1,0 +1,34 @@
+{"ts": "2026-12-26T22:10:44", "tool": "list_connected_browsers", "session": null, "input": "{}"}
+{"ts": "2026-12-26T22:12:02", "tool": "tabs_context_mcp", "session": null, "input": "{\"createIfEmpty\": true}"}
+{"ts": "2026-12-26T22:12:07", "tool": "navigate", "session": null, "input": "{\"url\": \"https://mail.google.com/mail/u/0/\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:13:37", "tool": "tabs_context_mcp", "session": null, "input": "{}"}
+{"ts": "2026-12-26T22:13:38", "tool": "computer", "session": null, "input": "{\"action\": \"screenshot\", \"tabId\": 1350450843, \"scale\": 0.4}"}
+{"ts": "2026-12-26T22:13:42", "tool": "navigate", "session": null, "input": "{\"url\": \"https://mail.google.com/mail/u/1/\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:13:45", "tool": "computer", "session": null, "input": "{\"action\": \"screenshot\", \"tabId\": 1350450843, \"scale\": 0.4}"}
+{"ts": "2026-12-26T22:13:52", "tool": "navigate", "session": null, "input": "{\"url\": \"https://mail.google.com/mail/u/2/\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:13:54", "tool": "tabs_context_mcp", "session": null, "input": "{}"}
+{"ts": "2026-12-26T22:13:56", "tool": "computer", "session": null, "input": "{\"action\": \"wait\", \"duration\": 3, \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:13:58", "tool": "tabs_context_mcp", "session": null, "input": "{}"}
+{"ts": "2026-12-26T22:14:01", "tool": "navigate", "session": null, "input": "{\"url\": \"https://mail.google.com/mail/u/3/\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:14:06", "tool": "computer", "session": null, "input": "{\"action\": \"wait\", \"duration\": 4, \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:15:59", "tool": "navigate", "session": 2, "input": "{\"url\": \"https://job-boards.greenhouse.io/cloudsek/jobs/6108743004\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:16:02", "tool": "read_page", "session": 2, "input": "{\"tabId\": 1350450843, \"filter\": \"interactive\"}"}
+{"ts": "2026-12-26T22:16:08", "tool": "javascript_tool", "session": 2, "input": "{\"action\": \"javascript_exec\", \"tabId\": 1350450843, \"text\": \"const f=document.querySelector('#application-form')||document.querySelector('form'); f? [...f.querySelectorAll('input,textarea,select,button[type=submit],[role=combobox]')].filter(e=>e.type!=='hidden').map(e=>{const l=(e.id&&document.querySelector('label[for=\\\"'+CSS.escape(e.id)+'\\\"]'))||e.closest('label');const grp=e.closest('fieldset');"}
+{"ts": "2026-12-26T22:16:17", "tool": "find", "session": 2, "input": "{\"query\": \"application form inputs: first name, last name, email, country combobox, phone, resume file input, current CTC, expected CTC\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:16:20", "tool": "form_input", "session": 2, "input": "{\"ref\": \"ref_141\", \"value\": \"Ayush\", \"tabId\": 1350450843, \"action_summary\": \"Sets First Name to Ayush\"}"}
+{"ts": "2026-12-26T22:16:29", "tool": "form_input", "session": 2, "input": "{\"ref\": \"ref_143\", \"value\": \"Sharma\", \"tabId\": 1350450843, \"action_summary\": \"Sets Last Name to Sharma\"}"}
+{"ts": "2026-12-26T22:16:30", "tool": "form_input", "session": 2, "input": "{\"ref\": \"ref_145\", \"value\": \"ayushcybertech@gmail.com\", \"tabId\": 1350450843, \"action_summary\": \"Sets Email to the applicant's email address\"}"}
+{"ts": "2026-12-26T22:16:31", "tool": "form_input", "session": 2, "input": "{\"ref\": \"ref_877\", \"value\": \"9 LPA\", \"tabId\": 1350450843, \"action_summary\": \"Sets current CTC to 9 LPA\"}"}
+{"ts": "2026-12-26T22:16:32", "tool": "form_input", "session": 2, "input": "{\"ref\": \"ref_879\", \"value\": \"12 to 15 LPA\", \"tabId\": 1350450843, \"action_summary\": \"Sets expected CTC to 12 to 15 LPA\"}"}
+{"ts": "2026-12-26T22:16:32", "tool": "file_upload", "session": 2, "input": "{\"ref\": \"ref_870\", \"paths\": [\"C:\\\\Users\\\\CFPL1\\\\OneDrive\\\\Desktop\\\\automation\\\\job-agent-data\\\\cv\\\\job-2\\\\Ayush_Sharma_CV.pdf\"], \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:16:33", "tool": "computer", "session": 2, "input": "{\"action\": \"left_click\", \"ref\": \"ref_149\", \"tabId\": 1350450843, \"action_summary\": \"Opens the Country dropdown\"}"}
+{"ts": "2026-12-26T22:16:35", "tool": "computer", "session": 2, "input": "{\"action\": \"type\", \"text\": \"India\", \"tabId\": 1350450843, \"action_summary\": \"Types India into the Country search\"}"}
+{"ts": "2026-12-26T22:16:36", "tool": "computer", "session": 2, "input": "{\"action\": \"screenshot\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:16:40", "tool": "computer", "session": 2, "input": "{\"action\": \"left_click\", \"coordinate\": [409, 460], \"tabId\": 1350450843, \"action_summary\": \"Selects India +91 as the phone country\"}"}
+{"ts": "2026-12-26T22:16:46", "tool": "computer", "session": 2, "input": "{\"action\": \"left_click\", \"coordinate\": [710, 365], \"tabId\": 1350450843, \"action_summary\": \"Focuses the Phone field\"}"}
+{"ts": "2026-12-26T22:16:47", "tool": "computer", "session": 2, "input": "{\"action\": \"type\", \"text\": \"8287070188\", \"tabId\": 1350450843, \"action_summary\": \"Types the applicant's phone number into the Phone field\"}"}
+{"ts": "2026-12-26T22:16:48", "tool": "javascript_tool", "session": 2, "input": "{\"action\": \"javascript_exec\", \"tabId\": 1350450843, \"text\": \"const f=document.querySelector('#application-form')||document.querySelector('form'); ({vals:Object.fromEntries(['first_name','last_name','email','phone','question_19148706004','question_19148707004'].map(i=>[i,document.getElementById(i).value])), country:(document.getElementById('country').closest('.select')||document.getElementById('coun"}
+{"ts": "2026-12-26T22:16:49", "tool": "computer", "session": 2, "input": "{\"action\": \"screenshot\", \"tabId\": 1350450843}"}
+{"ts": "2026-12-26T22:18:29", "tool": "tabs_create_mcp", "session": 7, "input": "{}"}
+{"ts": "2026-12-26T22:18:32", "tool": "navigate", "session": 7, "input": "{\"url\": \"https://job-boards.greenhouse.io/cloudsek/jobs/5997804004\", \"tabId\": 1350450844}"}
+{"ts": "2026-12-26T22:18:36", "tool": "javascript_tool", "session": 7, "input": "{\"action\": \"javascript_exec\", \"tabId\": 1350450844, \"text\": \"await new Promise(r=>setTimeout(r,2500)); const f=document.querySelector('#application-form')||document.querySelector('form'); f? [...f.querySelectorAll('input,textarea,select,[role=combobox]')].filter(e=>e.type!=='hidden').map(e=>{const l=(e.id&&document.querySelector('label[for=\\\"'+CSS.escape(e.id)+'\\\"]'))||e.closest('label');return {ta"}

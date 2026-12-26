@@ -1,0 +1,599 @@
+{
+  "_note": "Single source of truth for every CV. The tailor may select and reword bullets, never add facts. Edit this file to add real experience.",
+  "contact": {
+    "name": "Ayush Sharma",
+    "email": "ayushcybertech@gmail.com",
+    "phone": "+91-8287070188",
+    "location": "Pune, India",
+    "linkedin": "linkedin.com/in/ayush-sharma-11250a291",
+    "github": "",
+    "portfolio": ""
+  },
+  "headlines": [
+    "Penetration Tester | Web Application and Network Security",
+    "Penetration Tester | Application Security",
+    "Penetration Tester | Offensive Security",
+    "Security Analyst | Penetration Testing and Digital Forensics"
+  ],
+  "summary_numbers": [
+    "1",
+    "15"
+  ],
+  "summary_allowed_words": [],
+  "required_experience": [
+    "jci"
+  ],
+  "experience": [
+    {
+      "id": "jci",
+      "level": "professional",
+      "title": "Graduate Engineer Trainee, Penetration Testing",
+      "company": "Johnson Controls India",
+      "location": "Pune",
+      "start": "Jan 2026",
+      "end": "Present",
+      "bullets": [
+        {
+          "id": "jci-1",
+          "text": "Perform web application and internal network penetration testing aligned with the OWASP Testing Methodology."
+        },
+        {
+          "id": "jci-2",
+          "text": "Assess applications with Burp Suite Professional, identifying SQL injection, XSS, IDOR, CSRF and authentication flaws."
+        },
+        {
+          "id": "jci-3",
+          "text": "Use Nmap, Metasploit, Nessus, Wireshark and OWASP ZAP for reconnaissance, exploitation and network traffic analysis."
+        },
+        {
+          "id": "jci-4",
+          "text": "Carry out vulnerability assessments and security audits to identify misconfigurations, security weaknesses and exposure risks."
+        },
+        {
+          "id": "jci-5",
+          "text": "Combine manual and automated security testing that simulates real-world attack scenarios to validate security controls."
+        },
+        {
+          "id": "jci-6",
+          "text": "Apply CVSS scoring, document findings and write detailed technical reports with clear remediation recommendations."
+        },
+        {
+          "id": "jci-7",
+          "text": "Work with development and product teams on secure coding practices and vulnerability remediation."
+        },
+        {
+          "id": "jci-8",
+          "text": "Use AI-assisted techniques for vulnerability analysis and pattern recognition in offensive testing workflows."
+        }
+      ],
+      "roles": [
+        {
+          "title": "Graduate Engineer Trainee, Penetration Testing",
+          "start": "Jun 2026",
+          "end": "Present"
+        },
+        {
+          "title": "Penetration Testing Intern",
+          "start": "Jan 2026",
+          "end": "Jun 2026"
+        }
+      ]
+    },
+    {
+      "id": "ifso",
+      "level": "internship",
+      "title": "Digital Forensics Intern",
+      "company": "Delhi Police Cyber Cell (IFSO)",
+      "location": "",
+      "start": "Aug 2025",
+      "end": "Nov 2025",
+      "bullets": [
+        {
+          "id": "ifso-1",
+          "text": "Assisted in the forensic acquisition and analysis of digital devices, including mobile phones and laptops."
+        },
+        {
+          "id": "ifso-2",
+          "text": "Assisted in 15+ cybercrime investigations by analysing digital evidence and preparing case documentation."
+        },
+        {
+          "id": "ifso-3",
+          "text": "Developed a browser forensics tool that extracts browsing history, cookies, saved credentials and session data for investigations."
+        },
+        {
+          "id": "ifso-4",
+          "text": "Helped correlate forensic data with OSINT and malware analysis findings."
+        }
+      ]
+    },
+    {
+      "id": "niti",
+      "level": "internship",
+      "title": "Cybersecurity and Policy Research Intern",
+      "company": "NITI Aayog (Government of India)",
+      "location": "",
+      "start": "Jun 2025",
+      "end": "Aug 2025",
+      "bullets": [
+        {
+          "id": "niti-1",
+          "text": "Researched emerging cyber threats, attack vectors and global security trends to support policy recommendations."
+        },
+        {
+          "id": "niti-2",
+          "text": "Assisted in reviewing national and international cybersecurity frameworks to identify gaps and suggest improvements."
+        },
+        {
+          "id": "niti-3",
+          "text": "Prepared research briefs, technical summaries and presentations for cybersecurity policy discussions."
+        }
+      ]
+    }
+  ],
+  "lab": {
+    "title": "Red Team and Adversary Simulation: Independent Lab Practice",
+    "bullets": [
+      {
+        "id": "lab-1",
+        "text": "Built and operated self-hosted Active Directory lab environments to practise assumed-breach and post-exploitation attack chains."
+      },
+      {
+        "id": "lab-2",
+        "text": "Executed credential attacks including Pass-the-Hash, Pass-the-Ticket and DCSync to test privilege escalation and lateral movement paths in the lab."
+      },
+      {
+        "id": "lab-3",
+        "text": "Deployed and operated C2 infrastructure in the lab using Havoc C2, Sliver, Mythic, Cobalt Strike and Metasploit."
+      },
+      {
+        "id": "lab-4",
+        "text": "Practised adversary emulation on Active Directory-focused Hack The Box and TryHackMe environments, covering initial access through persistence."
+      },
+      {
+        "id": "lab-5",
+        "text": "Applied the MITRE ATT&CK framework and Cyber Kill Chain to plan attacks and map techniques to adversary TTPs."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "p-ai",
+      "name": "AI Threat Intelligence and Monitoring System",
+      "bullets": [
+        {
+          "id": "p-ai-1",
+          "text": "Built a threat detection pipeline that uses HDBSCAN clustering and XGBoost for anomaly detection and threat classification."
+        },
+        {
+          "id": "p-ai-2",
+          "text": "Implemented unsupervised behavioural analysis to find anomalous patterns in log data."
+        },
+        {
+          "id": "p-ai-3",
+          "text": "Built real-time monitoring with Prometheus and Grafana for tracking, alerting and visualisation of security events."
+        },
+        {
+          "id": "p-ai-4",
+          "text": "Automated log processing, threat scoring and risk classification."
+        }
+      ]
+    },
+    {
+      "id": "p-bf",
+      "name": "Browser Forensics and Investigation Framework",
+      "bullets": [
+        {
+          "id": "p-bf-1",
+          "text": "Developed a cross-browser forensics tool that extracts and visualises history, cookies, downloads, bookmarks and saved credentials."
+        },
+        {
+          "id": "p-bf-2",
+          "text": "Implemented safe database handling and temporary file isolation to protect evidence integrity."
+        },
+        {
+          "id": "p-bf-3",
+          "text": "Built URL normalisation and artifact correlation, with automated HTML, PDF and CSV reports."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Penetration Testing",
+      "level": "professional",
+      "items": [
+        "Burp Suite Professional",
+        "Nmap",
+        "Nessus",
+        "Metasploit",
+        "Wireshark",
+        "OWASP ZAP",
+        "OWASP Testing Methodology",
+        "VAPT",
+        "CVSS"
+      ]
+    },
+    {
+      "group": "Web Vulnerabilities",
+      "level": "professional",
+      "items": [
+        "SQL Injection",
+        "Cross-Site Scripting (XSS)",
+        "IDOR",
+        "CSRF",
+        "Authentication Flaws"
+      ]
+    },
+    {
+      "group": "Red Team and Adversary Simulation (lab)",
+      "level": "lab",
+      "items": [
+        "MITRE ATT&CK",
+        "Cyber Kill Chain",
+        "Assumed Breach Methodology",
+        "C2 Operations",
+        "Post-Exploitation"
+      ]
+    },
+    {
+      "group": "Active Directory and Lateral Movement (lab)",
+      "level": "lab",
+      "items": [
+        "Pass-the-Hash",
+        "Pass-the-Ticket",
+        "DCSync",
+        "Kerberos",
+        "LDAP",
+        "NTLM",
+        "SMB",
+        "WinRM"
+      ]
+    },
+    {
+      "group": "C2 and Offensive Tooling (lab)",
+      "level": "lab",
+      "items": [
+        "Havoc C2",
+        "Sliver",
+        "Mythic",
+        "Cobalt Strike",
+        "Metasploit (msfvenom)",
+        "Veil Framework",
+        "BeEF",
+        "GoPhish"
+      ]
+    },
+    {
+      "group": "Payload Development",
+      "level": "listed",
+      "items": [
+        "Custom shellcode",
+        "Loaders"
+      ]
+    },
+    {
+      "group": "Digital Forensics",
+      "level": "internship",
+      "items": [
+        "Forensic Acquisition",
+        "Evidence Handling",
+        "Browser Forensics",
+        "OSINT"
+      ]
+    },
+    {
+      "group": "Languages",
+      "level": "general",
+      "items": [
+        "Python",
+        "Bash",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "SQL"
+      ]
+    },
+    {
+      "group": "Tools",
+      "level": "general",
+      "items": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "React",
+        "WordPress"
+      ]
+    },
+    {
+      "group": "Monitoring and ML (projects)",
+      "level": "project",
+      "items": [
+        "HDBSCAN",
+        "XGBoost",
+        "Prometheus",
+        "Grafana"
+      ]
+    }
+  ],
+  "extra_terms": {
+    "active directory": "lab",
+    "red team": "lab",
+    "adversary simulation": "lab",
+    "adversary emulation": "lab",
+    "c2": "lab",
+    "hack the box": "lab",
+    "tryhackme": "lab",
+    "lateral movement": "lab",
+    "burp suite": "professional",
+    "penetration testing": "professional",
+    "xss": "professional",
+    "owasp": "professional",
+    "digital forensics": "internship",
+    "malware analysis": "internship",
+    "aws": "none",
+    "azure": "none",
+    "gcp": "none",
+    "kubernetes": "none",
+    "docker": "none",
+    "android": "none",
+    "ios": "none",
+    "java": "none",
+    "c++": "none",
+    "golang": "none",
+    "siem": "none",
+    "splunk": "none",
+    "oscp": "none",
+    "ceh": "none",
+    "crtp": "none",
+    "ejpt": "none",
+    "api": "none",
+    "cloud": "none",
+    "mobile": "none",
+    "source code review": "none",
+    "threat modeling": "none",
+    "bloodhound": "none",
+    "mimikatz": "none",
+    "nuclei": "none",
+    "sqlmap": "none",
+    "kali": "none"
+  },
+  "certifications": [
+    {
+      "name": "Google Cybersecurity Professional Certificate",
+      "issuer": "Google / Coursera",
+      "date": "Sep 2024",
+      "detail": ""
+    }
+  ],
+  "training": [
+    {
+      "name": "Web Application Penetration Testing"
+    },
+    {
+      "name": "Vulnerability Assessment and Penetration Testing"
+    },
+    {
+      "name": "Network Security and Digital Forensics"
+    }
+  ],
+  "education": [
+    {
+      "school": "Shri Balwant Institute of Technology (SBIT), GGSIPU",
+      "detail": "B.Tech, Computer Science | Sonipat, Haryana",
+      "date": "Graduated Nov 2026"
+    },
+    {
+      "school": "Bhai Parmanand Vidya Mandir, New Delhi",
+      "detail": "Class 12",
+      "date": "May 2022"
+    }
+  ],
+  "variants": {
+    "A": {
+      "for": "Penetration Tester, VAPT, Security Consultant",
+      "headline": "Penetration Tester | Web Application and Network Security",
+      "summary": "Penetration tester with about a year of hands-on experience at Johnson Controls, first as an intern and now as a graduate engineer trainee, covering web application and internal network testing. Skilled in Burp Suite Professional, Nmap, Nessus and Metasploit, with findings scored in CVSS and reported with clear remediation steps. Also completed internships in digital forensics and cybersecurity research, plus hands-on Active Directory lab practice.",
+      "order": [
+        "experience",
+        "skills",
+        "lab",
+        "projects",
+        "certifications",
+        "education"
+      ],
+      "experience": {
+        "jci": [
+          "jci-1",
+          "jci-2",
+          "jci-3",
+          "jci-4",
+          "jci-5",
+          "jci-6",
+          "jci-7",
+          "jci-8"
+        ],
+        "ifso": [
+          "ifso-2",
+          "ifso-3",
+          "ifso-4"
+        ],
+        "niti": [
+          "niti-1",
+          "niti-2"
+        ]
+      },
+      "lab": [
+        "lab-1",
+        "lab-2",
+        "lab-4"
+      ],
+      "projects": {
+        "p-ai": [
+          "p-ai-1",
+          "p-ai-3"
+        ],
+        "p-bf": [
+          "p-bf-1"
+        ]
+      },
+      "skill_groups": [
+        "Penetration Testing",
+        "Web Vulnerabilities",
+        "Active Directory and Lateral Movement (lab)",
+        "Languages",
+        "Tools"
+      ]
+    },
+    "B": {
+      "for": "Application Security Engineer",
+      "headline": "Penetration Tester | Application Security",
+      "summary": "Penetration tester with about a year of hands-on experience at Johnson Controls, first as an intern and now as a graduate engineer trainee, finding and reporting web application vulnerabilities including SQL injection, XSS, IDOR, CSRF and authentication flaws. Works with development and product teams on remediation and secure coding. Skilled in Burp Suite Professional and the OWASP Testing Methodology. Scripting skills include Python and Bash.",
+      "order": [
+        "experience",
+        "skills",
+        "projects",
+        "certifications",
+        "education"
+      ],
+      "experience": {
+        "jci": [
+          "jci-2",
+          "jci-7",
+          "jci-1",
+          "jci-6",
+          "jci-5",
+          "jci-4",
+          "jci-3",
+          "jci-8"
+        ],
+        "ifso": [
+          "ifso-3",
+          "ifso-2"
+        ],
+        "niti": [
+          "niti-2"
+        ]
+      },
+      "lab": [],
+      "projects": {
+        "p-ai": [
+          "p-ai-1",
+          "p-ai-3",
+          "p-ai-4"
+        ],
+        "p-bf": [
+          "p-bf-1",
+          "p-bf-3"
+        ]
+      },
+      "skill_groups": [
+        "Web Vulnerabilities",
+        "Penetration Testing",
+        "Languages",
+        "Tools",
+        "Monitoring and ML (projects)"
+      ]
+    },
+    "C": {
+      "for": "Offensive Security Engineer, Red Team (junior)",
+      "headline": "Penetration Tester | Offensive Security",
+      "summary": "Penetration tester with about a year of hands-on experience at Johnson Controls, first as an intern and now as a graduate engineer trainee, covering web application and internal network testing. Builds on this with hands-on lab practice in Active Directory attacks, C2 operations and MITRE ATT&CK-aligned adversary emulation. Reports findings with CVSS scoring and clear remediation steps.",
+      "order": [
+        "experience",
+        "lab",
+        "skills",
+        "projects",
+        "certifications",
+        "education"
+      ],
+      "experience": {
+        "jci": [
+          "jci-1",
+          "jci-3",
+          "jci-2",
+          "jci-5",
+          "jci-4",
+          "jci-6",
+          "jci-7"
+        ],
+        "ifso": [
+          "ifso-2",
+          "ifso-4"
+        ],
+        "niti": [
+          "niti-1"
+        ]
+      },
+      "lab": [
+        "lab-1",
+        "lab-2",
+        "lab-3",
+        "lab-4",
+        "lab-5"
+      ],
+      "projects": {
+        "p-ai": [
+          "p-ai-1"
+        ]
+      },
+      "skill_groups": [
+        "Penetration Testing",
+        "Red Team and Adversary Simulation (lab)",
+        "Active Directory and Lateral Movement (lab)",
+        "C2 and Offensive Tooling (lab)",
+        "Payload Development",
+        "Languages"
+      ]
+    },
+    "D": {
+      "for": "Digital Forensics Analyst (junior)",
+      "headline": "Security Analyst | Penetration Testing and Digital Forensics",
+      "summary": "Security analyst with internship experience in digital forensics at the Delhi Police Cyber Cell (IFSO), assisting in 15+ cybercrime investigations, and about a year of hands-on penetration testing at Johnson Controls as an intern and graduate engineer trainee. Built a browser forensics tool for extracting and analysing browser artifacts. Comfortable with evidence handling, OSINT and technical reporting.",
+      "order": [
+        "experience",
+        "projects",
+        "skills",
+        "certifications",
+        "education"
+      ],
+      "experience": {
+        "jci": [
+          "jci-1",
+          "jci-4",
+          "jci-6",
+          "jci-3",
+          "jci-8"
+        ],
+        "ifso": [
+          "ifso-1",
+          "ifso-2",
+          "ifso-3",
+          "ifso-4"
+        ],
+        "niti": [
+          "niti-1",
+          "niti-3"
+        ]
+      },
+      "lab": [],
+      "projects": {
+        "p-bf": [
+          "p-bf-1",
+          "p-bf-2",
+          "p-bf-3"
+        ],
+        "p-ai": [
+          "p-ai-1",
+          "p-ai-2"
+        ]
+      },
+      "skill_groups": [
+        "Digital Forensics",
+        "Penetration Testing",
+        "Languages",
+        "Tools",
+        "Monitoring and ML (projects)"
+      ]
+    }
+  }
+}

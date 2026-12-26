@@ -1,0 +1,162 @@
+{
+  "variant": "D",
+  "headline": "Security Analyst | Penetration Testing and Digital Forensics",
+  "summary": "Security analyst with internship experience in digital forensics at the Delhi Police Cyber Cell (IFSO), assisting in 15+ cybercrime investigations, and about a year of hands-on penetration testing at Johnson Controls as an intern and graduate engineer trainee. Built a browser forensics tool for extracting and analysing browser artifacts. Comfortable with evidence handling, OSINT and technical reporting.",
+  "order": [
+    "experience",
+    "projects",
+    "skills",
+    "certifications",
+    "education"
+  ],
+  "experience": [
+    {
+      "id": "jci",
+      "bullets": [
+        {
+          "src": "jci-1",
+          "text": "Perform web application and internal network penetration testing aligned with the OWASP Testing Methodology."
+        },
+        {
+          "src": "jci-4",
+          "text": "Carry out vulnerability assessments and security audits to identify misconfigurations, security weaknesses and exposure risks."
+        },
+        {
+          "src": "jci-6",
+          "text": "Apply CVSS scoring, document findings and write detailed technical reports with clear remediation recommendations."
+        },
+        {
+          "src": "jci-3",
+          "text": "Use Nmap, Metasploit, Nessus, Wireshark and OWASP ZAP for reconnaissance, exploitation and network traffic analysis."
+        },
+        {
+          "src": "jci-8",
+          "text": "Use AI-assisted techniques for vulnerability analysis and pattern recognition in offensive testing workflows."
+        }
+      ]
+    },
+    {
+      "id": "ifso",
+      "bullets": [
+        {
+          "src": "ifso-1",
+          "text": "Assisted in the forensic acquisition and analysis of digital devices, including mobile phones and laptops."
+        },
+        {
+          "src": "ifso-2",
+          "text": "Assisted in 15+ cybercrime investigations by analysing digital evidence and preparing case documentation."
+        },
+        {
+          "src": "ifso-3",
+          "text": "Developed a browser forensics tool that extracts browsing history, cookies, saved credentials and session data for investigations."
+        },
+        {
+          "src": "ifso-4",
+          "text": "Helped correlate forensic data with OSINT and malware analysis findings."
+        }
+      ]
+    },
+    {
+      "id": "niti",
+      "bullets": [
+        {
+          "src": "niti-1",
+          "text": "Researched emerging cyber threats, attack vectors and global security trends to support policy recommendations."
+        },
+        {
+          "src": "niti-3",
+          "text": "Prepared research briefs, technical summaries and presentations for cybersecurity policy discussions."
+        }
+      ]
+    }
+  ],
+  "lab": [],
+  "projects": [
+    {
+      "id": "p-bf",
+      "bullets": [
+        {
+          "src": "p-bf-1",
+          "text": "Developed a cross-browser forensics tool that extracts and visualises history, cookies, downloads, bookmarks and saved credentials."
+        },
+        {
+          "src": "p-bf-2",
+          "text": "Implemented safe database handling and temporary file isolation to protect evidence integrity."
+        },
+        {
+          "src": "p-bf-3",
+          "text": "Built URL normalisation and artifact correlation, with automated HTML, PDF and CSV reports."
+        }
+      ]
+    },
+    {
+      "id": "p-ai",
+      "bullets": [
+        {
+          "src": "p-ai-1",
+          "text": "Built a threat detection pipeline that uses HDBSCAN clustering and XGBoost for anomaly detection and threat classification."
+        },
+        {
+          "src": "p-ai-2",
+          "text": "Implemented unsupervised behavioural analysis to find anomalous patterns in log data."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Digital Forensics",
+      "items": [
+        "Forensic Acquisition",
+        "Evidence Handling",
+        "Browser Forensics",
+        "OSINT"
+      ]
+    },
+    {
+      "group": "Penetration Testing",
+      "items": [
+        "Burp Suite Professional",
+        "Nmap",
+        "Nessus",
+        "Metasploit",
+        "Wireshark",
+        "OWASP ZAP",
+        "OWASP Testing Methodology",
+        "VAPT",
+        "CVSS"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "Bash",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "SQL"
+      ]
+    },
+    {
+      "group": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "React",
+        "WordPress"
+      ]
+    },
+    {
+      "group": "Monitoring and ML (projects)",
+      "items": [
+        "HDBSCAN",
+        "XGBoost",
+        "Prometheus",
+        "Grafana"
+      ]
+    }
+  ],
+  "include_training": true
+}

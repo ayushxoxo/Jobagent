@@ -1,0 +1,203 @@
+{
+  "variant": "C",
+  "headline": "Penetration Tester | Offensive Security",
+  "summary": "Penetration tester with about a year of hands-on experience at Johnson Controls, first as an intern and now as a graduate engineer trainee, covering web application and internal network penetration testing. Reports findings with CVSS scoring and clear remediation recommendations, and works with development and product teams on vulnerability remediation. Builds on this with hands-on lab practice in Active Directory attacks, C2 operations and MITRE ATT&CK-aligned adversary emulation. Scripting skills include Python and Bash.",
+  "order": [
+    "experience",
+    "skills",
+    "lab",
+    "projects",
+    "certifications",
+    "education"
+  ],
+  "experience": [
+    {
+      "id": "jci",
+      "bullets": [
+        {
+          "src": "jci-1",
+          "text": "Perform web application and internal network penetration testing aligned with the OWASP Testing Methodology."
+        },
+        {
+          "src": "jci-2",
+          "text": "Assess applications with Burp Suite Professional, identifying SQL injection, XSS, IDOR, CSRF and authentication flaws."
+        },
+        {
+          "src": "jci-3",
+          "text": "Use Nmap, Metasploit, Nessus, Wireshark and OWASP ZAP for reconnaissance, exploitation and network traffic analysis."
+        },
+        {
+          "src": "jci-5",
+          "text": "Combine manual and automated security testing that simulates real-world attack scenarios to validate security controls."
+        },
+        {
+          "src": "jci-6",
+          "text": "Document findings with CVSS scoring and write detailed technical reports with clear remediation recommendations."
+        },
+        {
+          "src": "jci-7",
+          "text": "Work with development and product teams on vulnerability remediation and secure coding practices."
+        },
+        {
+          "src": "jci-8",
+          "text": "Use AI-assisted techniques for vulnerability analysis and pattern recognition in offensive testing workflows."
+        },
+        {
+          "src": "jci-4",
+          "text": "Carry out vulnerability assessments and security audits to identify misconfigurations, security weaknesses and exposure risks."
+        }
+      ]
+    },
+    {
+      "id": "ifso",
+      "bullets": [
+        {
+          "src": "ifso-3",
+          "text": "Developed a browser forensics tool that extracts browsing history, cookies, saved credentials and session data for investigations."
+        },
+        {
+          "src": "ifso-4",
+          "text": "Helped correlate forensic data with OSINT and malware analysis findings."
+        }
+      ]
+    },
+    {
+      "id": "niti",
+      "bullets": [
+        {
+          "src": "niti-1",
+          "text": "Researched emerging cyber threats, attack vectors and global security trends to support policy recommendations."
+        },
+        {
+          "src": "niti-3",
+          "text": "Prepared research briefs, technical summaries and presentations for cybersecurity policy discussions."
+        }
+      ]
+    }
+  ],
+  "lab": [
+    {
+      "src": "lab-5",
+      "text": "Applied the MITRE ATT&CK framework and Cyber Kill Chain to plan attacks and map techniques to adversary TTPs."
+    },
+    {
+      "src": "lab-4",
+      "text": "Practised adversary emulation on Active Directory-focused Hack The Box and TryHackMe environments, covering initial access through persistence."
+    },
+    {
+      "src": "lab-2",
+      "text": "Executed credential attacks including Pass-the-Hash, Pass-the-Ticket and DCSync to test privilege escalation and lateral movement paths in the lab."
+    },
+    {
+      "src": "lab-3",
+      "text": "Deployed and operated C2 infrastructure in the lab using Havoc C2, Sliver, Mythic, Cobalt Strike and Metasploit."
+    },
+    {
+      "src": "lab-1",
+      "text": "Built and operated self-hosted Active Directory lab environments to practise assumed-breach and post-exploitation attack chains."
+    }
+  ],
+  "projects": [
+    {
+      "id": "p-ai",
+      "bullets": [
+        {
+          "src": "p-ai-4",
+          "text": "Automated log processing, threat scoring and risk classification."
+        },
+        {
+          "src": "p-ai-1",
+          "text": "Built a threat detection pipeline that uses HDBSCAN clustering and XGBoost for anomaly detection and threat classification."
+        }
+      ]
+    },
+    {
+      "id": "p-bf",
+      "bullets": [
+        {
+          "src": "p-bf-3",
+          "text": "Built URL normalisation and artifact correlation, with automated HTML, PDF and CSV reports."
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Penetration Testing",
+      "items": [
+        "Burp Suite Professional",
+        "Metasploit",
+        "Nmap",
+        "Nessus",
+        "OWASP ZAP",
+        "Wireshark",
+        "OWASP Testing Methodology",
+        "VAPT",
+        "CVSS"
+      ]
+    },
+    {
+      "group": "Web Vulnerabilities",
+      "items": [
+        "SQL Injection",
+        "Cross-Site Scripting (XSS)",
+        "IDOR",
+        "CSRF",
+        "Authentication Flaws"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "Bash",
+        "JavaScript",
+        "SQL"
+      ]
+    },
+    {
+      "group": "Red Team and Adversary Simulation (lab)",
+      "items": [
+        "MITRE ATT&CK",
+        "Cyber Kill Chain",
+        "Assumed Breach Methodology",
+        "C2 Operations",
+        "Post-Exploitation"
+      ]
+    },
+    {
+      "group": "Active Directory and Lateral Movement (lab)",
+      "items": [
+        "Pass-the-Hash",
+        "Pass-the-Ticket",
+        "DCSync",
+        "Kerberos",
+        "LDAP",
+        "NTLM",
+        "SMB",
+        "WinRM"
+      ]
+    },
+    {
+      "group": "C2 and Offensive Tooling (lab)",
+      "items": [
+        "Havoc C2",
+        "Sliver",
+        "Mythic",
+        "Cobalt Strike",
+        "Metasploit (msfvenom)",
+        "Veil Framework",
+        "BeEF",
+        "GoPhish"
+      ]
+    },
+    {
+      "group": "Payload Development",
+      "items": [
+        "Custom shellcode",
+        "Loaders"
+      ]
+    }
+  ],
+  "include_training": true
+}
